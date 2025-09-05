@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+
+{% block title %}{{ page.title }}{% endblock %}
+
+{% block content %}
+  {{ page.content }}
+<h1>RAPPORT DE STAGE PREMIERE ANNÉE</h1>
+  <iframe src="{{ SITEURL }}/theme/doc/{{ page.pdf }}" style="height: 500px; width: 100%; border: none; margin-top: 20px;">
+  </iframe>
+{% endblock %}
